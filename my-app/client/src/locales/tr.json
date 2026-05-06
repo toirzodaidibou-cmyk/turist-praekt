@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "places": "Yerler",
+    "history": "Tarih",
+    "culture": "Kültür",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "title": "Tacikistan'ı Keşfedin",
+    "subtitle": "Yüksek dağların ve kadim tarihin ülkesi",
+    "cta": "Yolculuğa başlayın"
+  }
+}

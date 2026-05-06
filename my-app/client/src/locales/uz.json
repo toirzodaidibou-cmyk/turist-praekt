@@ -1,0 +1,35 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "places": "Joylar",
+    "history": "Tarix",
+    "culture": "Madaniyat",
+    "contact": "Aloqa"
+  },
+  "hero": {
+    "title": "Tojikistonni Kashf Eting",
+    "subtitle": "Baland tog'lar va qadimiy tarix mamlakati",
+    "cta": "Sayohatni boshlang"
+  },
+  "history_section": {
+    "title": "Qadimiy Tarix",
+    "subtitle": "Ming yillik meros",
+    "description": "Tojikiston boy va qadimiy tarixga ega. Ipak yo'lining markazida joylashgan.",
+    "period1_title": "Somoniylar Davri",
+    "period2_title": "Ipak Yo'li",
+    "period3_title": "Zamonaviy Tojikiston",
+    "button": "Tarixni o'rganish"
+  },
+  "beauty": {
+    "title": "Tabiat Go'zalligi",
+    "subtitle": "Tog' mo'jizalari"
+  },
+  "landmarks": {
+    "title": "Dushanbe Diqqatga Sazovor Joylari",
+    "subtitle": "Zamonaviylik va Tarix"
+  },
+  "map": {
+    "title": "Tojikiston Xaritasi",
+    "subtitle": "Baland tog'lar mamlakati"
+  }
+}

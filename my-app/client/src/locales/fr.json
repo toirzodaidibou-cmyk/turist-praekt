@@ -1,0 +1,9 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "places": "Lieux",
+    "history": "Histoire",
+    "culture": "Culture",
+    "contact": "Contact"
+  }
+}

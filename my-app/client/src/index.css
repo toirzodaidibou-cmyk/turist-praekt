@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode for Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --animate-slow-zoom: slow-zoom 20s ease-in-out infinite alternate;
+  --animate-fade-in-up: fade-in-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+
+  @keyframes slow-zoom {
+    from { transform: scale(1); }
+    to { transform: scale(1.15); }
+  }
+
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply antialiased selection:bg-blue-500 selection:text-white font-sans;
+}
+
+.animation-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animation-delay-400 {
+  animation-delay: 400ms;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 dark:bg-gray-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-blue-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-blue-700;
+}
+
+/* Swiper custom styles */
+.swiper-pagination-bullet {
+  @apply !bg-white !opacity-40 !w-2 !h-2 !transition-all !duration-500;
+}
+
+.swiper-pagination-bullet-active {
+  @apply !opacity-100 !w-10 !rounded-full !bg-blue-500;
+}
+
+/* Custom Line Pagination for Softclub-style Hero */
+.custom-swiper-pagination .swiper-pagination-bullet {
+  @apply !w-16 !h-1.5 !rounded-full !bg-white !opacity-30 !transition-all !duration-500 !mx-1;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet-active {
+  @apply !opacity-100 !bg-white;
+}
+
+.backdrop-blur-xl {
+  backdrop-filter: blur(24px);
+}

@@ -1,0 +1,154 @@
+{
+  "common": {
+    "home": "Home",
+    "about": "About",
+    "places": "Places",
+    "explore": "Explore",
+    "contact": "Contact",
+    "scroll": "Scroll",
+    "discovery": "Discovery"
+  },
+  "nav": {
+    "home": "Home",
+    "places": "Places",
+    "history": "History",
+    "culture": "Culture",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Discover Tajikistan",
+    "subtitle": "The land of high mountains and ancient history",
+    "cta": "Start Journey",
+    "slide1": { "title": "Pamir Mountains", "subtitle": "The Roof of the World" },
+    "slide2": { "title": "Iskanderkul", "subtitle": "Turquoise Legend of Fann" },
+    "slide3": { "title": "Panj River", "subtitle": "Border of Civilizations" },
+    "slide4": { "title": "Fann Mountains", "subtitle": "The Emerald Peaks" },
+    "slide5": { "title": "Dushanbe", "subtitle": "The Modern Capital" }
+  },
+  "history": {
+    "title": "Ancient History",
+    "subtitle": "Heritage of Millennia",
+    "description": "Tajikistan possesses a rich and ancient history, dating back to the earliest times. Located at the heart of the Silk Road, it has witnessed the rise of great empires and the formation of a unique Aryan culture.",
+    "period1_title": "Samanid Era",
+    "period1_desc": "The golden age of Tajik culture and science in the 9th-10th centuries.",
+    "period2_title": "Silk Road",
+    "period2_desc": "A hub of trade and cultural exchange between East and West.",
+    "period3_title": "Modern Tajikistan",
+    "period3_desc": "Independence and rapid development in the 21st century.",
+    "silk_road": "Silk Road",
+    "trade_hub": "Trade Hub",
+    "empires": "Empires",
+    "royal_legacy": "Royal Legacy",
+    "years_legacy": "Years of Legacy",
+    "button": "Explore History"
+  },
+  "beauty": {
+    "title": "Natural Beauty",
+    "subtitle": "Mountain Wonders",
+    "description": "Explore the four pillars of Tajik tourism, each offering a unique glimpse into the heart of Central Asia.",
+    "tag": {
+      "nature": "Nature",
+      "adventure": "Adventure",
+      "scenic": "Scenic",
+      "culture": "Culture"
+    },
+    "mountains": {
+      "title": "Pamir Mountains",
+      "text": "The Roof of the World, featuring some of the highest peaks on Earth."
+    },
+    "rivers": {
+      "title": "Panj River",
+      "text": "A mighty river that carves through the mountains."
+    },
+    "lakes": {
+      "title": "Iskanderkul",
+      "text": "A stunning turquoise lake in the Fann Mountains."
+    },
+    "history": {
+      "title": "Hissar Fortress",
+      "text": "An ancient stronghold that stands as a symbol of the region."
+    }
+  },
+  "videos": {
+    "title": "Video Showcase",
+    "subtitle": "See Tajikistan with your own eyes",
+    "subtitle_desc": "Experience Tajikistan through high-definition cinematic journeys.",
+    "v1": { "title": "Pamir Landscapes", "text": "The beauty of the Pamir Mountains." },
+    "v2": { "title": "Tajik Culture", "text": "National dances and costumes." },
+    "v3": { "title": "Great History", "text": "Historical monuments of Panjakent." },
+    "v4": { "title": "Unique Nature", "text": "Emerald lakes and waterfalls." },
+    "v5": { "title": "Tajik Hospitality", "text": "Ancient traditions of welcoming guests." },
+    "v6": { "title": "National Art", "text": "Shashmaqom music and instruments." },
+    "v7": { "title": "Sacred Places", "text": "Historical mosques and mausoleums." },
+    "v8": { "title": "Modern Tajikistan", "text": "The rapid development of Dushanbe." }
+  },
+  "safeddara": {
+    "title": "Safed Dara Resort",
+    "subtitle": "Tajikistan's Winter Wonderland",
+    "description": "Escape to the breathtaking heights of Safed Dara, Tajikistan's premier ski resort.",
+    "location_label": "Location",
+    "location_value": "Varzob Region",
+    "skiing": "Skiing",
+    "cable_car": "Cable Car",
+    "button": "Book Winter Escape"
+  },
+  "landmarks": {
+    "title": "Cultural Landmarks of Dushanbe",
+    "subtitle": "Modern Beauty & History",
+    "museum": { "title": "National Museum", "text": "Discover the rich history." },
+    "independence": { "title": "Independence Square", "text": "The heart of the capital." }
+  },
+  "symbols": {
+    "title": "National Symbols of Tajikistan",
+    "subtitle": "Pride & Sovereignty",
+    "flag": { "title": "State Flag", "text": "The tricolor represents unity." },
+    "emblem": { "title": "National Emblem", "text": "Features a rising sun." }
+  },
+  "heroes": {
+    "title": "National Heroes",
+    "subtitle": "Pride of the Tajik Nation",
+    "somoni": { "name": "Ismoil Somoni", "role": "Founder of the Samanid Empire" },
+    "rudaki": { "name": "Abu Abdallah Rudaki", "role": "Father of Persian Poetry" },
+    "ferdowsi": { "name": "Ferdowsi", "role": "Author of Shahnameh" },
+    "ghafurov": { "name": "Bobojon Ghafurov", "role": "Academic & Statesman" },
+    "ayni": { "name": "Sadriddin Ayni", "role": "Founder of Modern Literature" },
+    "tursunzoda": { "name": "Mirzo Tursunzoda", "role": "Peoples Poet" },
+    "legacy": "Legacy"
+  },
+  "about": {
+    "title": "About Creator",
+    "bio_label": "Biography",
+    "bio_title": "Developer & Dreamer",
+    "bio_text": "My name is Idiboy Toirzoda. I was born on October 18, 2006, in Rudaki district, Tajikistan. My education began in a preschool institution at the age of six. Later, I studied from grade 1 to 11 at Secondary School No. 10.\n\nAfter graduating from school, I was admitted to the Tajik Technical University named after Academician Osimi, where I am currently studying as a programmer. I am now in my second year.\n\nIn addition to university, I am also improving my skills at SoftClub Academy, where I focus on modern technologies and practical development.\n\nMy goal is to become a professional developer and create useful digital products for people.",
+    "form": {
+      "idea_label": "Your Idea",
+      "idea_placeholder": "Share your idea for improving the website...",
+      "feedback_label": "Your Feedback",
+      "feedback_placeholder": "Leave your feedback...",
+      "name_label": "Your Name (Optional)",
+      "name_placeholder": "How should we call you?",
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent.",
+      "error": "Failed to send message. Please try again."
+    },
+    "social": {
+      "whatsapp_text": "Write to Idiboy on WhatsApp"
+    }
+  },
+  "footer": {
+    "mission": "Celebrating the eternal beauty and hospitality of Tajikistan. Your gateway to the heart of the Silk Road and the Roof of the World.",
+    "explore": "Explore",
+    "company": "Company",
+    "experience": "Experience",
+    "connect": "Connect",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "copyright": "Made with ❤️ for Tajikistan",
+    "description": "TajikWonders - Discovery of the Hidden Gems"
+  },
+  "map": {
+    "title": "Map of Tajikistan",
+    "subtitle": "The Land of High Mountains",
+    "desc": "Tajikistan is divided into 4 main regions."
+  }
+}

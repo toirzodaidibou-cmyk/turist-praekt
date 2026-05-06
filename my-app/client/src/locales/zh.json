@@ -1,0 +1,19 @@
+{
+  "nav": {
+    "home": "首页",
+    "places": "景点",
+    "history": "历史",
+    "culture": "文化",
+    "contact": "联系我们"
+  },
+  "hero": {
+    "title": "探索塔吉克斯坦",
+    "subtitle": "高山与古老历史的国度",
+    "cta": "开启旅程"
+  },
+  "history_section": {
+    "title": "古老历史",
+    "subtitle": "千年的遗产",
+    "description": "塔吉克斯坦拥有丰富而古老的历史。该国曾是丝绸之路的心脏。"
+  }
+}
